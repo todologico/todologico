@@ -1,4 +1,4 @@
-# AI Engineer | AI & Machine Learning | PHP Laravel | Golang | Python 🚀
+# AI Engineer | Python | Golang | PHP Laravel 🚀
 
 ### Senior Software Developer · AI Solutions Architect · Founder at Rendoro
 
