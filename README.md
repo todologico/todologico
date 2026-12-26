@@ -6,7 +6,7 @@ I'm a software developer with **15+ years of experience** designing, developing,
 
 I'm deeply passionate about Artificial Intelligence and its potential to expand human capabilities, transform businesses, and unlock new possibilities. I believe we are entering an extraordinary era where technology enables us to achieve things that seemed impossible until recently.
 
-As the founder of **Rendoro**, I focus on building scalable AI-powered B2B/B2C solutions for companies selling physical products, including advanced eCommerce platforms, B2B portals, online catalogs, AI agents, and intelligent business automation systems.
+I focus on building scalable AI-powered B2B/B2C solutions for companies selling physical products, including advanced eCommerce platforms, B2B portals, online catalogs, AI agents, and intelligent business automation systems.
 
 My experience spans a wide range of projects, from high-performance eCommerce platforms and wholesale business systems to enterprise software and solutions for insurance companies.
 
